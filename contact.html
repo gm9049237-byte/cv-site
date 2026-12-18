@@ -1,1 +1,316 @@
-<h1>Contact Me</h1>
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>التواصل | غادي محمد</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Tahoma, Arial, sans-serif;
+            background: #f3f6fa;
+            color: #182d45;
+            line-height: 1.8;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .wrap {
+            width: 92%;
+            max-width: 1060px;
+            margin: auto;
+        }
+
+        header {
+            background: #12304b;
+            color: white;
+            padding: 18px 0;
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        nav {
+            display: flex;
+            gap: 8px;
+        }
+
+        nav a {
+            padding: 10px 16px;
+            border-radius: 8px;
+        }
+
+        nav a:hover,
+        nav a.active {
+            background: #19788b;
+        }
+
+        main {
+            padding: 45px 0;
+        }
+
+        .subtitle {
+            color: #19788b;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        h1 {
+            font-size: 42px;
+            margin: 15px 0;
+        }
+
+        .description {
+            color: #586b80;
+            margin-bottom: 40px;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 28px;
+            border: 1px solid #dce3e9;
+            border-radius: 16px;
+        }
+
+        .card h2 {
+            margin-top: 0;
+            color: #12304b;
+            font-size: 24px;
+        }
+
+        .contact-item {
+            margin: 20px 0;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #e4eaf0;
+        }
+
+        .contact-item strong {
+            display: block;
+            color: #19788b;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 18px;
+            border: 1px solid #ccd8e2;
+            border-radius: 8px;
+            background: #f8fafc;
+            font-family: inherit;
+            font-size: 15px;
+        }
+
+        input:focus,
+        textarea:focus {
+            outline: 2px solid #19788b;
+        }
+
+        textarea {
+            min-height: 130px;
+            resize: vertical;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #19788b;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #12304b;
+        }
+
+        .back {
+            margin-top: 22px;
+        }
+
+        footer {
+            background: #12304b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 700px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            h1 {
+                font-size: 32px;
+            }
+
+            .navbar {
+                justify-content: center;
+            }
+
+            nav a {
+                padding: 8px 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="wrap navbar">
+
+            <div class="logo">سيرتي الذاتية</div>
+
+            <nav>
+                <a href="index.html">الرئيسية</a>
+                <a href="skills.html">المهارات</a>
+                <a href="contact.html" class="active">التواصل</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="wrap">
+
+        <div class="subtitle">للاستفسارات والتواصل</div>
+
+        <h1>تواصلي معي</h1>
+
+        <p class="description">
+            يسعدني التواصل معكم ومناقشة فرص التعاون
+            والمشاريع التقنية وتبادل الخبرات.
+        </p>
+
+        <div class="contact-grid">
+
+            <section class="card">
+
+                <h2>معلومات التواصل</h2>
+
+                <div class="contact-item">
+                    <strong>الاسم</strong>
+                    غادي محمد
+                </div>
+
+                <div class="contact-item">
+                    <strong>البريد الإلكتروني</strong>
+                    <a href="mailto:ghadi@example.com" dir="ltr">
+                        ghadi@example.com
+                    </a>
+                </div>
+
+                <div class="contact-item">
+                    <strong>الموقع</strong>
+                    صنعاء - اليمن
+                </div>
+
+                <div class="contact-item">
+                    <strong>مجال الاهتمام</strong>
+                    تقنية المعلومات وتطوير البرمجيات
+                </div>
+
+            </section>
+
+            <section class="card">
+
+                <h2>إرسال رسالة</h2>
+
+                <form onsubmit="sendMessage(event)">
+
+                    <label for="name">الاسم الكامل</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="أدخل اسمك"
+                        required
+                    >
+
+                    <label for="email">البريد الإلكتروني</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="أدخل بريدك الإلكتروني"
+                        required
+                    >
+
+                    <label for="message">الرسالة</label>
+
+                    <textarea
+                        id="message"
+                        placeholder="اكتب رسالتك هنا"
+                        required
+                    ></textarea>
+
+                    <button type="submit" class="btn">
+                        إرسال الرسالة
+                    </button>
+
+                </form>
+
+            </section>
+
+        </div>
+
+        <div class="back">
+            <a href="index.html" class="btn">
+                العودة إلى الرئيسية
+            </a>
+        </div>
+
+    </main>
+
+    <footer>
+        جميع الحقوق محفوظة © 2026 | غادي محمد
+    </footer>
+
+    <script>
+        function sendMessage(event) {
+            event.preventDefault();
+            alert("هذا نموذج تجريبي، لم يتم إرسال الرسالة فعلياً.");
+        }
+    </script>
+
+</body>
+
+</html>
